@@ -1,0 +1,11 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:f="/lib/form">
+    <f:entry title="${%Shortcode Name}" field="name"
+             description="${%e.g. company-logo — use lowercase letters, digits, underscores, plus, or hyphen}">
+        <f:textbox/>
+    </f:entry>
+    <f:entry title="${%Image URL}" field="imageUrl"
+             description="${%URL of the image to display, e.g. https://cdn.example.com/logo.png}">
+        <f:textbox/>
+    </f:entry>
+</j:jelly>

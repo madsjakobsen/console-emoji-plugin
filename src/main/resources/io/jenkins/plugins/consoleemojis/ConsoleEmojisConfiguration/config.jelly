@@ -1,0 +1,13 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:f="/lib/form">
+    <f:section title="${%Custom Emojis}" description="${%Define custom shortcode names mapped to an image URL. Custom emojis take precedence over userContent files and EmojiPack extensions.}">
+        <f:advanced>
+            <f:block>
+                <f:entry title="${%Custom Emoji Mappings}">
+                    <f:repeatableProperty field="customEmojis" add="${%Add Custom Emoji}"/>
+                </f:entry>
+            </f:block>
+        </f:advanced>
+    </f:section>
+
+</j:jelly>
